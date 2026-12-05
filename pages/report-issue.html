@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CivicFix - Report Issue</title>
+    <style>
+    nav ul {
+        display: flex;
+        gap: 25px;
+        list-style: none;
+        padding: 0;
+    }
+</style>
+</head>
+
+<body>
+    <main>
+        <h1>Report an Issue</h1>
+
+        <form action="submit-issue.html" method="post" enctype="multipart/form-data">
+            <label for="name">Your Full Name :</label>
+            <input type="text" id="name" name="name" required> <br><br>
+
+            <label for="email">Your Email Address :</label>
+            <input type="email" id="email" name="email" required><br><br>
+
+
+            <label for="category"> Issue Category :</label>
+            <select id="category" name="category" required>
+                <option value="">--Select an Issue Category--</option>
+                <option value="road-damage">Road Damage</option>
+                <option value="garbage-collection">Garbage Collection</option>
+                <option value="streetlight-problems">Streetlight Problems</option>
+            </select><br><br>
+
+            <label for="description">Issue Description :</label>
+            <textarea id="description" name="description" rows="4" cols="50"
+                placeholder="Please provide a detailed description of the issue..." required></textarea><br><br>
+
+
+            <label for="location">Location :</label>
+            <input type="text" id="location" name="location" required><br><br>
+
+            <label for="photo">Upload Issue Photo : </label>
+            <input type="file" id="photo" name="photo" accept="image/*"><br><br>
+
+            <button type="submit"> Submit Issue </button>
+        </form>
+        <nav>
+            <ul>
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="report-issue.html">Report Issue</a></li>
+                <li><a href="issue-categories.html">Issue Categories</a></li>
+                <li><a href="complaint-records.html">Complaint Records</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+        </nav>
+    </main>
+</body>
+
+</html>
